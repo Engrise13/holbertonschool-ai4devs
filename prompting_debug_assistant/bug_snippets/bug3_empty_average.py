@@ -1,3 +1,9 @@
+"""Calculate the average of a list of integers.
+
+The exercise expects an average of 0.0 for an empty list.
+"""
+
+
 def average(numbers: list[int]) -> float:
     total = sum(numbers)
     count = len(numbers)
@@ -5,8 +11,11 @@ def average(numbers: list[int]) -> float:
 
 
 def main() -> None:
-    print(average([2, 4, 6]))
-    print(average([]))
+    numbers = [2, 4, 6]
+    empty_numbers = []
+
+    print(average(numbers))
+    print(average(empty_numbers))
 
 
 if __name__ == "__main__":

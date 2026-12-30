@@ -1,3 +1,9 @@
+"""Check whether an integer is even.
+
+An even number leaves a remainder of zero when divided by two.
+"""
+
+
 def is_even(number: int) -> bool:
     if number % 2 == 0
         return True
@@ -5,8 +11,11 @@ def is_even(number: int) -> bool:
 
 
 def main() -> None:
-    print(is_even(4))
-    print(is_even(5))
+    even_number = 4
+    odd_number = 5
+
+    print(is_even(even_number))
+    print(is_even(odd_number))
 
 
 if __name__ == "__main__":

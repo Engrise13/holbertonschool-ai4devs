@@ -1,3 +1,9 @@
+"""Calculate the total of two whole-number prices.
+
+The example supplies each price as text, as a form field would.
+"""
+
+
 def add_prices(first_price: str, second_price: str) -> int:
     total = first_price + second_price
     return total
@@ -6,7 +12,9 @@ def add_prices(first_price: str, second_price: str) -> int:
 def main() -> None:
     first_price = "7"
     second_price = "8"
-    print(add_prices(first_price, second_price))
+
+    total = add_prices(first_price, second_price)
+    print(total)
 
 
 if __name__ == "__main__":
