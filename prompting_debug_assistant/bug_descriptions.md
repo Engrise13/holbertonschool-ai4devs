@@ -44,16 +44,16 @@ Data type misuse.
 **Notes**  
 The `+` operator joins the strings, so the program prints `78` and `123`.
 
-## bug 5 — `bug5.py`
+## bug 5 — `bug5.c`
 
 **Intended Behavior**  
-Calculate how many boxes are needed to pack all the items. Packing `11` items in boxes that hold `5` each requires `3` boxes.
+Calculate how many boxes are needed to pack all the items. With a capacity of `5` items per box, print `3` for `11` items and `2` for `10` items.
 
 **Issue Type**  
-Standard library misuse.
+Integer division error.
 
 **Notes**  
-The program rounds down and prints `2`. Two boxes can hold only `10` items.
+Integer division drops the remainder, so the program prints `2` for both examples. The first example leaves one item unpacked.
 
 ## bug 6 — `bug6.js`
 
