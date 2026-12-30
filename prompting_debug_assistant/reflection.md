@@ -2,24 +2,24 @@
 
 ## Introduction
 
-For a Holberton assignment, I delegated the creation of six short programs with deliberate bugs in Python, C, and JavaScript to AI. I broke the assignment into stages and assigned each stage in order. AI described how each program should behave, diagnosed the bugs, saved the corrected versions separately, and wrote the debugging log, validation report, and a short report for each bug. Keeping the original snippets made it easy to reproduce the problems and compare the behavior before and after each fix.
+For a Holberton assignment, I organized a debugging exercise and delegated the work to AI in stages. AI created six short programs with deliberate bugs in Python, C, and JavaScript, described their expected behavior, diagnosed the errors, and saved the fixes in separate files. It also wrote the debugging log and reports. Keeping both versions made it possible to reproduce each bug and compare the results.
 
 ## Strengths
 
-AI handled every part of this assignment easily. The snippets were small, and the expected behavior was already documented, so the assistant had enough context to diagnose each problem quickly. It also explained its suggestions in detail and turned the work into readable reports. The easiest bug for me to understand was the missing colon in Python because the error message pointed straight to it. The C program that calculated how many boxes were needed for eleven items took me the most thought. The explanation walked through why integer division gives two full boxes, why one item is still left over, and how checking the remainder accounts for that item. Following those steps helped me understand why the fix worked.
+AI diagnosed the bugs quickly because the snippets were short and their expected behavior was documented. The missing colon in Python was straightforward because the error message pointed to it. The C example needed more explanation. Integer division gives two full boxes for eleven items when each box holds five, and the remaining item needs a third box. Following that example helped me understand why checking the remainder fixes the calculation.
 
 ## Weaknesses
 
-I did not notice any weaknesses in how AI handled this particular assignment. I would expect a harder time in a very large codebase, especially if the problem is undocumented or the expected behavior is unclear. A snippet can be enough when the cause is local, like a missing colon. In a larger project, the output might depend on code several files away or on assumptions that the prompt leaves out. In that situation, I would first narrow down where the problem occurs and give the assistant a reproducible example.
+I did not notice any weaknesses in this assignment. I would expect AI to have a harder time with a large codebase when the problem is undocumented or the expected behavior is unclear. In that case, I would first narrow down where the problem occurs and give AI a reproducible example with the expected and actual results.
 
 ## Human Role
 
-My role was to delegate each step, organize the workflow, and check that the results matched the assignment. I reviewed the fixes and made sure I could follow the reasoning behind them. AI ran the original examples and added edge cases, such as passing an empty list to the average function or checking how the box calculation handles an exact fit. All twenty-three checks passed. The checks mattered because a program can run successfully and still give the wrong answer, as several of the original snippets did.
+My role was to organize the workflow, delegate each step, and check the results myself. I went through the explanations and fixes to make sure I understood why each bug happened and why the change worked. AI ran the original examples and additional cases, including an empty list for the average function and an exact fit for the box calculation. All twenty-three checks passed. For the box example, eleven items required three boxes, while ten items still required two. Seeing both results showed me when the remainder actually changed the answer.
 
 ### Trust in AI Suggestions
 
-I trusted the AI's suggestions enough to try them because they pointed to specific lines and explained the behavior I saw. I trusted each fix as a solution only after I could follow the explanation and verify the results against the expected behavior. For the C example, checking eleven items showed that the extra box was added. Checking ten items showed that an exact fit still used two boxes. My trust would be lower if the expected behavior were unclear or I could not reproduce the bug. In that situation, I would treat the suggestion as a hypothesis and look for a test that could confirm or disprove it.
+I trusted the suggestions enough to try them because they pointed to specific lines and explained the output. I accepted each fix after I understood the change and verified the results. My trust would be lower if I could not reproduce the bug or if the expected behavior were unclear. In that situation, I would treat the suggestion as a hypothesis and look for a test to check it.
 
 ## Conclusion
 
-I think AI will become a regular part of how developers debug code. I would use it again to get a first diagnosis, compare possible fixes, and document what changed. I would still define the expected behavior myself and check the result before treating a bug as fixed.
+I think AI will become a regular part of debugging. I would use it again to diagnose bugs, compare fixes, and document the changes. I would still define what the code should do, understand the proposed fix, and check the result before calling the bug fixed.
