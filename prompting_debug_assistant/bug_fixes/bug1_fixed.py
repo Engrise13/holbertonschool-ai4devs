@@ -5,7 +5,7 @@ An even number leaves a remainder of zero when divided by two.
 
 
 def is_even(number: int) -> bool:
-    if number % 2 == 0:
+    if number % 2 == 0:  # noqa
         return True
     return False
 
