@@ -54,14 +54,3 @@ Standard library misuse.
 
 **Notes**  
 The program rounds down and prints `2`. Two boxes can hold only `10` items.
-
-## bug 6 — `bug6.c`
-
-**Intended Behavior**  
-Add all three numbers in the array. For `{2, 4, 6}`, print `12`.
-
-**Issue Type**  
-Off-by-one error.
-
-**Notes**  
-The condition `index < 2` makes the loop stop after adding `2` and `4`. The program prints `6`.
