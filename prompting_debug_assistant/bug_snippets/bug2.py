@@ -14,7 +14,8 @@ def largest_number(numbers: list[int]) -> int:
 
 def main() -> None:
     numbers = [3, 8, 2]
-    print(largest_number(numbers))
+    largest = largest_number(numbers)
+    print(largest)
 
 
 if __name__ == "__main__":

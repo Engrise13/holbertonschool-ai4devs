@@ -14,7 +14,8 @@ def main() -> None:
     numbers = [2, 4, 6]
     empty_numbers = []
 
-    print(average(numbers))
+    sample_average = average(numbers)
+    print(sample_average)
     print(average(empty_numbers))
 
 

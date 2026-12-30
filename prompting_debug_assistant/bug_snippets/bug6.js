@@ -15,6 +15,9 @@ function main() {
     const limit = 3;
     const total = sumUpTo(limit);
     console.log(total);
+
+    const singleNumberTotal = sumUpTo(1);
+    console.log(singleNumberTotal);
 }
 
 main();

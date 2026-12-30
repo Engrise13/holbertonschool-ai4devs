@@ -16,6 +16,9 @@ def main() -> None:
     total = add_prices(first_price, second_price)
     print(total)
 
+    another_total = add_prices("12", "3")
+    print(another_total)
+
 
 if __name__ == "__main__":
     main()

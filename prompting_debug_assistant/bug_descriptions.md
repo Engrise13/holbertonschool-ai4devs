@@ -36,13 +36,13 @@ The program prints `4.0`, then raises `ZeroDivisionError` when it tries to divid
 ## bug 4 — `bug4.py`
 
 **Intended Behavior**  
-Add two whole-number prices provided as strings. For `"7"` and `"8"`, print `15`.
+Add two whole-number prices provided as strings. Print `15` for each pair of inputs, `("7", "8")` and `("12", "3")`.
 
 **Issue Type**  
 Data type misuse.
 
 **Notes**  
-The `+` operator joins the two strings, so the program prints `78`.
+The `+` operator joins the strings, so the program prints `78` and `123`.
 
 ## bug 5 — `bug5.py`
 
@@ -58,10 +58,10 @@ The program rounds down and prints `2`. Two boxes can hold only `10` items.
 ## bug 6 — `bug6.js`
 
 **Intended Behavior**\
-Add the integers from `1` through the given limit. For a limit of `3`, print `6`.
+Add the integers from `1` through the given limit. Print `6` for a limit of `3` and `1` for a limit of `1`.
 
 **Issue Type**\
 Off-by-one error.
 
 **Notes**\
-The loop condition `number < limit` skips the limit itself. The program adds `1 + 2` and prints `3`.
+The loop condition `number < limit` skips the limit itself. The program prints `3` for the first example and `0` for the second.

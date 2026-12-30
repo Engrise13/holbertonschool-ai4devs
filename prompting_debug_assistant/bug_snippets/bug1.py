@@ -14,7 +14,8 @@ def main() -> None:
     even_number = 4
     odd_number = 5
 
-    print(is_even(even_number))
+    even_result = is_even(even_number)
+    print(even_result)
     print(is_even(odd_number))
 
 
