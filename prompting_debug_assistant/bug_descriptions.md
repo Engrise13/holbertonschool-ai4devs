@@ -54,3 +54,14 @@ Standard library misuse.
 
 **Notes**  
 The program rounds down and prints `2`. Two boxes can hold only `10` items.
+
+## bug 6 — `bug6.js`
+
+**Intended Behavior**\
+Add the integers from `1` through the given limit. For a limit of `3`, print `6`.
+
+**Issue Type**\
+Off-by-one error.
+
+**Notes**\
+The loop condition `number < limit` skips the limit itself. The program adds `1 + 2` and prints `3`.
